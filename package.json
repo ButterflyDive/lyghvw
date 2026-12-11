@@ -1,0 +1,41 @@
+{
+  "name": "cryptoterm",
+  "version": "1.1.0",
+  "description": "Ultra-fast TUI crypto & meme coin terminal with Universal AI Signal Copilot (Gemini, OpenRouter, DeepSeek, Groq).",
+  "main": "bin/cli.js",
+  "bin": {
+    "cryptoterm": "./bin/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fchyoga/cryptoterm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fchyoga/cryptoterm/issues"
+  },
+  "homepage": "https://github.com/fchyoga/cryptoterm#readme",
+  "scripts": {
+    "start": "./bin/cli.js",
+    "build": "go build -ldflags=\"-s -w\" -o cryptoterm cmd/cryptoterm/main.go",
+    "test": "go test ./..."
+  },
+  "keywords": [
+    "cryptoterm",
+    "crypto",
+    "cryptocurrency",
+    "binance",
+    "terminal",
+    "tui",
+    "bubbletea",
+    "golang",
+    "dexscreener",
+    "memecoin",
+    "solana",
+    "bitcoin",
+    "price-tracker",
+    "cli",
+    "trading"
+  ],
+  "author": "fchyoga",
+  "license": "MIT"
+}
